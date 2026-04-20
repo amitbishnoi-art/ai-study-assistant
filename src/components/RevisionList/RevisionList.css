@@ -1,0 +1,95 @@
+.revision-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.revision-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+}
+
+.revision-item:hover {
+  background: var(--bg-glass-strong);
+  border-color: var(--border-light);
+}
+
+.revision-item.completed {
+  opacity: 0.5;
+}
+
+.revision-date-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 52px;
+  padding: 8px;
+  background: var(--accent-gradient-subtle);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.revision-date-badge .day {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-primary-light);
+}
+
+.revision-date-badge .month {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.revision-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.revision-info .topic-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.revision-info .subject-name {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.revision-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.revision-actions button {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  font-size: 1rem;
+  transition: all var(--transition-fast);
+}
+
+.revision-actions button:hover {
+  color: var(--text-primary);
+  background: var(--bg-glass);
+}
+
+.revision-actions .complete-btn:hover {
+  color: var(--success);
+}

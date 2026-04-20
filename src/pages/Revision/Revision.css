@@ -1,0 +1,68 @@
+.revision-page-layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.revision-calendar-card {
+  padding: 20px;
+  position: sticky;
+  top: 32px;
+}
+
+.revision-calendar-card h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+}
+
+.revision-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.revision-section {
+  padding: 24px;
+}
+
+.revision-section h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.revision-add-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.calendar-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-secondary);
+  margin: 2px auto 0;
+}
+
+@media (max-width: 768px) {
+  .revision-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .revision-calendar-card {
+    position: static;
+  }
+
+  .revision-add-form {
+    grid-template-columns: 1fr;
+  }
+}
